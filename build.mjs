@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 // Pinned upstream commits. scripts/update-pins.mjs (run daily by .github/workflows/update-data.yml) rewrites these.
 export const PINS = {
   ggg: '550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3', // grindinggear/skilltree-export
-  pob: '343b054ce6f6d9abab9e101d17cd27e2cf15f8a5', // PathOfBuildingCommunity/PathOfBuilding
+  pob: '55021d35f0c4c60a34a5abc3408966fe219a4174', // PathOfBuildingCommunity/PathOfBuilding
 };
 export const POB_DIR = 'src/Data/TimelessJewelData';
 const GGG = `https://raw.githubusercontent.com/grindinggear/skilltree-export/${PINS.ggg}`;
